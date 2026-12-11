@@ -117,39 +117,3 @@ document.getElementById("track-btn").addEventListener("click", () => track(input
 input.addEventListener("keydown", (e) => { if (e.key === "Enter") track(input.value); });
 document.querySelectorAll(".chip").forEach((chip) =>
   chip.addEventListener("click", () => { input.value = chip.dataset.code; track(chip.dataset.code); }));
-
-const quotes = {
-  couch: {
-    regular: "A couch by Regular Post costs 4 mates and a lot of swearing. Arrives on the Sup hill by Saturday arvo.",
-    esky: "A couch won't fit in an esky. We tried. The esky is now a couch.",
-    boot: "A couch can earn the Boot only by hosting the best nap of the weekend. Many have tried.",
-  },
-  esky: {
-    regular: "A full esky by Regular Post: 2 sets of carrying, and it arrives lighter than it left. Mysterious.",
-    esky: "An esky inside an esky. Postage is one ice bag and one bad pun.",
-    boot: "The esky that got the Boot is still talked about. It had cold ones when nobody else did.",
-  },
-  gumboot: {
-    regular: "One left gumboot: free postage, because nobody wants it without the right one.",
-    esky: "Gumboot by Esky Express arrives dry for once. Price: your dignity.",
-    boot: "A boot getting the Boot. Postage is waived, and Aunty sheds a single tear.",
-  },
-  glitter: {
-    regular: "Glitter by Regular Post costs nothing up front. You will be paying for it until 2031.",
-    esky: "Glitter in an esky. Every tinny in the esky is now fabulous.",
-    boot: "Glitter can't be held aloft. It's already everywhere, including your boot.",
-  },
-  tent: {
-    regular: "A wet tent by Regular Post: 1 bin bag, 1 sigh. Will dry out by about Wednesday.",
-    esky: "A tent will not fit in an esky, but the esky will fit in the tent. Booked.",
-    boot: "A tent that survived Saturday night's rain deserves the Boot. Approved.",
-  },
-};
-
-const item = document.getElementById("calc-item");
-const tier = document.getElementById("calc-tier");
-const out = document.getElementById("calc-out");
-const quote = () => { out.textContent = quotes[item.value][tier.value]; };
-item.addEventListener("change", quote);
-tier.addEventListener("change", quote);
-quote();
