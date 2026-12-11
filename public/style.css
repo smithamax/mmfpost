@@ -15,7 +15,6 @@ a { color: var(--red); }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2rem); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
-.parody-bar { background: var(--ink); color: #fff; font-size: 0.82rem; padding: 0.45rem 1rem; text-align: center; }
 
 .site-header { background: #fff; border-bottom: 1px solid var(--line); }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-top: 0.8rem; padding-bottom: 0.8rem; }
