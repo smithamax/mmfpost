@@ -1,0 +1,5 @@
+source: false
+artifacts: [server.js, public]
+services:
+  web:
+    command: node server.js

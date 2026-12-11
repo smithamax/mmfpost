@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MMF Post – a parody postal service for Meredith Music Festival</title>
+  <meta name="description" content="MMF Post is a joke. A parody postal service for Meredith Music Festival punters. Track your parcel to the Sup. Not a real postal service.">
+  <link rel="icon" href="/logo.svg">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="parody-bar" role="note">
+    <strong>This is a parody.</strong> MMF Post is a festival joke, not a postal service, and has nothing to do with Australia Post.
+    We never ask for addresses, personal details, or payment. If anything claiming to be us does, it isn't us.
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="MMF Post home">
+      <img src="/logo.svg" alt="" width="44" height="44">
+      <span>MMF&nbsp;<b>Post</b></span>
+    </a>
+    <nav>
+      <a href="#track">Track</a>
+      <a href="#send">Send</a>
+      <a href="#locations">Find us</a>
+      <a href="#help">Help</a>
+    </nav>
+  </header>
+
+  <div class="alert" role="status">
+    <span class="pill">Service alert</span>
+    Deliveries to the Supernatural Amphitheatre are delayed while the hill is full of couches. Parcels may arrive dusty, sunburnt or emotionally changed.
+  </div>
+
+  <main>
+    <section class="hero" id="track">
+      <div class="hero-copy">
+        <h1>Where's my parcel, Aunty?</h1>
+        <p>Track anything you sent, lost, or left at the Sup in 2009. Type any tracking number you like. They're all made up anyway.</p>
+        <div class="track-box" id="track-form">
+          <label for="tracking">Tracking number</label>
+          <div class="track-row">
+            <input id="tracking" type="text" maxlength="40" autocomplete="off" spellcheck="false" placeholder="e.g. BOOT-2026-SUP">
+            <button type="button" id="track-btn">Track</button>
+          </div>
+          <p class="hint">Or try one: <button type="button" class="chip" data-code="BOOT-2026-SUP">BOOT-2026-SUP</button>
+            <button type="button" class="chip" data-code="ESKY-0042">ESKY-0042</button>
+            <button type="button" class="chip" data-code="COUCH-1991">COUCH-1991</button></p>
+        </div>
+      </div>
+      <div class="result" id="result" aria-live="polite" hidden></div>
+    </section>
+
+    <section id="send">
+      <h2>Postage tiers</h2>
+      <p class="lede">Prices are in vibes. No money changes hands, because this is not a real shop.</p>
+      <div class="tiers">
+        <article class="tier">
+          <h3>Regular Post</h3>
+          <p class="price">3–5 sets</p>
+          <ul>
+            <li>Walked down from Camp by a mate</li>
+            <li>Stops for a dim sim on the way</li>
+            <li>Arrives roughly when the headliner does</li>
+          </ul>
+        </article>
+        <article class="tier">
+          <h3>Esky Express</h3>
+          <p class="price">1 lap of the Sup</p>
+          <ul>
+            <li>Shipped cold, on ice, in an esky</li>
+            <li>Rolled downhill for speed</li>
+            <li>Contents may be a little bit drunk</li>
+          </ul>
+        </article>
+        <article class="tier featured">
+          <span class="ribbon">Highest honour</span>
+          <h3>The Boot</h3>
+          <p class="price">1 raised boot</p>
+          <ul>
+            <li>Held aloft by 13,000 people at once</li>
+            <li>Only for parcels that truly earned it</li>
+            <li>Cannot be bought, only bestowed</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="calc">
+        <h3>Postage calculator</h3>
+        <div class="calc-row">
+          <label>What are you sending?
+            <select id="calc-item">
+              <option value="couch">A couch</option>
+              <option value="esky">An esky (full)</option>
+              <option value="gumboot">One gumboot, the left one</option>
+              <option value="glitter">A bag of glitter</option>
+              <option value="tent">A tent that was dry on Friday</option>
+            </select>
+          </label>
+          <label>Tier
+            <select id="calc-tier">
+              <option value="regular">Regular Post</option>
+              <option value="esky">Esky Express</option>
+              <option value="boot">The Boot</option>
+            </select>
+          </label>
+        </div>
+        <p class="calc-out" id="calc-out" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="locations">
+      <h2>Find a post office</h2>
+      <div class="locations">
+        <div class="loc"><h3>Sup Stage Parcel Locker</h3><p>Under the hill. Open whenever the music is. Lockers are just couches.</p></div>
+        <div class="loc"><h3>Campground Letterbox</h3><p>The third tent on the left past the flag with the inflatable on it. Probably.</p></div>
+        <div class="loc"><h3>Dead Letter Office</h3><p>Lost property, near the chai. Holds 400 sunnies and one very good hat.</p></div>
+        <div class="loc"><h3>Meredith Gift Express Lane</h3><p>Fastest delivery on site. Couriers run it in the nude.</p></div>
+      </div>
+    </section>
+
+    <section id="help">
+      <h2>Help &amp; support</h2>
+      <details><summary>Can I send something to my real address?</summary><p>No. MMF Post does not deliver anything, anywhere, ever. It has no forms for your address and never will. If a message claiming to be from MMF Post asks for your details or a payment, it is a scam.</p></details>
+      <details><summary>My parcel was refused at the gate.</summary><p>It may have violated the No Dickheads Policy. Have a think about what you did.</p></details>
+      <details><summary>What's the Boot tier?</summary><p>At Meredith, punters raise a boot for the set that blew their minds. Parcels can't buy it. They have to earn it.</p></details>
+      <details><summary>Can I talk to a person?</summary><p>Aunty is busy. Try the person next to you on the hill; they're lovely.</p></details>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>MMF Post</strong> is a fan parody made for fun around Meredith Music Festival. It is not a postal service, is not affiliated with or endorsed by Australia Post, and collects no personal information.</p>
+    <p>No Dickheads. No real parcels. Be nice to each other.</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
